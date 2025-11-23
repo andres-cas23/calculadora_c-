@@ -1,0 +1,4 @@
+C:\Users\Usuario\Desktop\LaMalaCalculadora\obj\Debug\net9.0\BadCalc_VeryBad.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\LaMalaCalculadora\obj\Debug\net9.0\BadCalc_VeryBad.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\LaMalaCalculadora\obj\Debug\net9.0\BadCalc_VeryBad.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\LaMalaCalculadora\obj\Debug\net9.0\BadCalc_VeryBad.csproj.CoreCompileInputs.cache
